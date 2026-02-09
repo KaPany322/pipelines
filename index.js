@@ -1,0 +1,1 @@
+console.log("Kakashka Pidory suka blyat nahui")
